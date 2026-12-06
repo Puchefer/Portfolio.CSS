@@ -1163,16 +1163,3 @@ video.wcard__img { background: var(--ink-2); }
 }
 
 .reel__qrs a span { display: block; text-align: center; margin-top: .4rem; font-size: .8rem; font-weight: 800; text-transform: uppercase; letter-spacing: .06em; }
-
-/* ---------- PORTADA SOLO CON EL NOMBRE ---------- */
-.hero__title { transform: translateY(-50%); }
-.hero__sign { bottom: 22%; right: 7%; }
-@media (max-width: 760px) {
-    .hero__title { transform: translateY(-50%); }
-    .hero__sign { top: auto; bottom: 30%; right: 6%; width: 50vw; }
-}
-.hero::after { display: none; }
-.hero__sign { bottom: 9%; right: 9%; width: min(24vw, 340px); }
-@media (max-width: 760px) {
-    .hero__sign { bottom: 36%; right: 8%; width: 48vw; }
-}
